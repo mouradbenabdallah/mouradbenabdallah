@@ -1,23 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=header&text=Hey%2C%20I'm%20Mourad%20👋&fontSize=40&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
-</div>
 
----
+<sub>VOL. 2026 · No. 1 · Tunisia 🇹🇳 · github.com/mouradbenabdallah</sub>
 
-<div align="center">
+# The Mourad Ben Abdallah Times
 
-```
-███╗   ███╗ ██████╗ ██╗   ██╗██████╗  █████╗ ██████╗
-████╗ ████║██╔═══██╗██║   ██║██╔══██╗██╔══██╗██╔══██╗
-██╔████╔██║██║   ██║██║   ██║██████╔╝███████║██║  ██║
-██║╚██╔╝██║██║   ██║██║   ██║██╔══██╗██╔══██║██║  ██║
-██║ ╚═╝ ██║╚██████╔╝╚██████╔╝██║  ██║██║  ██║██████╔╝
-╚═╝     ╚═╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝
-```
-
-### `> Full-Stack Developer & Engineering Student — Tunisia 🇹🇳`
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Laravel+%7C+Angular+%7C+Spring+Boot+%7C+FastAPI;Building+scalable+%26+efficient+solutions;Open+to+Job+%26+Alternance+Opportunities)](https://git.io/typing-svg)
+<sub><b>FULL-STACK DEVELOPER & ENGINEERING STUDENT</b> · OPEN TO JOB & ALTERNANCE OPPORTUNITIES</sub>
 
 <br/>
 
@@ -28,59 +15,114 @@
 
 ---
 
-## 👾 About Me
+<table>
+<tr>
+<td width="48%" valign="top">
 
-```yaml
-name: Mourad Ben Abdallah
-location: Tunisia 🇹🇳
-education:
-  - BSc in Information Systems Development — ITEAM university ✅
-  - Engineering Degree in Computer Engineering — In Progress 🎓
-status: Open to Job & Alternance Opportunities 🚀
+### Top stories
 
-focus:
-  - Full-Stack Web & Mobile Application Development
-  - LMS / ERP Integrations & Analytics Portals
-  - Scalable & Efficient Software Architecture
+<b>Edora Analytics Portal</b><br/><sub>Laravel analytics portal for a Moodle-based LMS. Internship project.</sub><br/><br/>
+<b>BudgetFlow</b><br/><sub>Personal finance app for Tunisian users with offline local AI insights.</sub><br/><br/>
+<b>Tunisian Hoods</b><br/><sub>FiveM / QBCore roleplay server, run end to end.</sub><br/><br/>
+<a href="https://github.com/mouradbenabdallah/cashtocash-projet-groupe-1-TC-6"><b>CashToCash</b></a><br/><sub>Team budget management web app (PHP · MySQL · Bootstrap).</sub>
 
-current_learning:
-  - Cloud Architecture
-  - DevOps Practices
-  - AI/ML Integration in Web Apps
-```
+</td>
+<td width="26%" valign="top">
+
+### By the numbers
+
+Backend: <b>Laravel · Spring Boot · FastAPI</b><br/>
+Frontend: <b>Angular</b><br/>
+Data: <b>PostgreSQL · MySQL</b><br/>
+Ops: <b>Docker · GitHub Actions</b><br/>
+Degrees: <b>BSc ✅ · Engineering 🎓</b>
+
+</td>
+<td width="26%" valign="top">
+
+### Classifieds
+
+<b>Seeking:</b> job & alternance<br/>
+<b>Based in:</b> Tunisia<br/>
+<b>Languages:</b> French, English<br/>
+<b>Focus:</b> LMS / ERP integrations, analytics portals
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔥 What I've Built
+## Delivery pipeline
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=mouradbenabdallah&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Fmouradbenabdallah.png" alt="mouradbenabdallah hero visual" />
+</p>
+
+**Mourad Ben Abdallah** · Full-stack developer & engineering student
+
+## Operating principles
+
+<pre><code>ROLE        = Full-stack developer & engineering student
+LOCATION    = Tunisia 🇹🇳
+STATUS      = Open to job & alternance opportunities 🚀
+EDUCATION   = BSc Information Systems Development (ITEAM University) ✅
+              Engineering degree in Computer Engineering (in progress) 🎓
+FOCUS       = Full-stack web & mobile · LMS / ERP integrations & analytics portals
+LEARNING    = Cloud architecture · DevOps practices · AI/ML in web apps</code></pre>
+
+## Uptime in motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mouradbenabdallah&theme=github-dark" alt="mouradbenabdallah contribution activity" />
+</p>
+
+## Service signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mouradbenabdallah&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Fmouradbenabdallah.png" alt="mouradbenabdallah stats visual" />
+</p>
+
+## Infrastructure shipped
 
 ### 📊 Edora Analytics Portal
 > Laravel · Moodle REST API/OAuth · Keycloak · Internship Project
+
 Analytics portal for Edora LMS (a Moodle-based EdTech company), built during my Full Stack Developer internship. Integrates with Moodle over REST API/OAuth, and I proposed architecture changes including Keycloak for identity management and role-based interfaces. Co-presented the portal to the team.
 
 ### 💰 BudgetFlow — Personal Finance App
 > Laravel · PostgreSQL · Docker · Local AI (Mistral 7B via Ollama)
-Personal budget management app for Tunisian users (TND currency), with offline AI-generated spending insights — the model runs locally, so no financial data leaves the user's machine.
+
+Personal budget management app for Tunisian users (TND currency), with offline AI-generated spending insights. The model runs locally, so no financial data leaves the user's machine.
 
 ### 🎮 Tunisian Hoods — FiveM Roleplay Server
 > Lua · QBCore · Discord API · Infra/DDoS mitigation
+
 Ongoing side project running a GTA roleplay server end-to-end: custom QBCore scripts, inventory/asset creation, Discord Rich Presence and moderation tooling, plus infrastructure and DDoS-mitigation research for the hosting side.
 
 ### 📦 Intelligent Email Module
 > ERP Integration · ML-based categorization · Automated processing
-Built as part of an ERP platform — automated email routing and categorization using machine learning techniques.
+
+Built as part of an ERP platform: automated email routing and categorization using machine learning techniques.
 
 ### 💰 CashToCash — Budget Management Web App
 > PHP · MySQL · Bootstrap · Team Project (ITEAM University)
+
 Collaborative personal budget management app built with a team at ITEAM University.
 [🔗 GitHub](https://github.com/mouradbenabdallah/cashtocash-projet-groupe-1-TC-6)
 
 ### 🌐 Full-Stack Web Applications
 > Angular · .NET Core · REST APIs · Auth systems
+
 Multiple web apps built with admin dashboards and authentication systems.
 
----
+## Platform toolkit
 
-## 🛠️ Tech Stack
+<p><code>mourad@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=mouradbenabdallah&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Fmouradbenabdallah.png" alt="mouradbenabdallah stack visual" />
+</p>
 
 ### 💻 Languages
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
@@ -113,9 +155,11 @@ Multiple web apps built with admin dashboards and authentication systems.
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white)
 
----
+## Keep it moving
 
-## 🌐 Let's Connect
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=mouradbenabdallah&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Fmouradbenabdallah.png" alt="mouradbenabdallah social visual" />
+</p>
 
 <div align="center">
 
@@ -126,23 +170,6 @@ Multiple web apps built with admin dashboards and authentication systems.
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mouradbenabdallah&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=mouradbenabdallah&theme=dracula&hide_border=false" />
-
-<br/><br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mouradbenabdallah&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
-
----
-
 ## 🐍 Watch My Contributions Get Eaten
 
 <div align="center">
@@ -150,6 +177,5 @@ Multiple web apps built with admin dashboards and authentication systems.
 </div>
 
 ---
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer&animation=fadeIn" />
-</div>
+
+<div align="center"><sub>Mourad Ben Abdallah · profile built with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></div>
