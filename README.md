@@ -15,7 +15,7 @@
 ╚═╝     ╚═╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝
 ```
 
-### `> Software Engineer in the Making — Tunisia 🇹🇳`
+### `> Full-Stack Developer & Engineering Student — Tunisia 🇹🇳`
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Laravel+%7C+Angular+%7C+Spring+Boot+%7C+FastAPI;Building+scalable+%26+efficient+solutions;Open+to+Job+%26+Alternance+Opportunities)](https://git.io/typing-svg)
 
@@ -48,6 +48,35 @@ current_learning:
   - DevOps Practices
   - AI/ML Integration in Web Apps
 ```
+
+---
+
+## 🔥 What I've Built
+
+### 📊 Edora Analytics Portal
+> Laravel · Moodle REST API/OAuth · Keycloak · Internship Project
+Analytics portal for Edora LMS (a Moodle-based EdTech company), built during my Full Stack Developer internship. Integrates with Moodle over REST API/OAuth, and I proposed architecture changes including Keycloak for identity management and role-based interfaces. Co-presented the portal to the team.
+
+### 💰 BudgetFlow — Personal Finance App
+> Laravel · PostgreSQL · Docker · Local AI (Mistral 7B via Ollama)
+Personal budget management app for Tunisian users (TND currency), with offline AI-generated spending insights — the model runs locally, so no financial data leaves the user's machine.
+
+### 🎮 Tunisian Hoods — FiveM Roleplay Server
+> Lua · QBCore · Discord API · Infra/DDoS mitigation
+Ongoing side project running a GTA roleplay server end-to-end: custom QBCore scripts, inventory/asset creation, Discord Rich Presence and moderation tooling, plus infrastructure and DDoS-mitigation research for the hosting side.
+
+### 📦 Intelligent Email Module
+> ERP Integration · ML-based categorization · Automated processing
+Built as part of an ERP platform — automated email routing and categorization using machine learning techniques.
+
+### 💰 CashToCash — Budget Management Web App
+> PHP · MySQL · Bootstrap · Team Project (ITEAM University)
+Collaborative personal budget management app built with a team at ITEAM University.
+[🔗 GitHub](https://github.com/mouradbenabdallah/cashtocash-projet-groupe-1-TC-6)
+
+### 🌐 Full-Stack Web Applications
+> Angular · .NET Core · REST APIs · Auth systems
+Multiple web apps built with admin dashboards and authentication systems.
 
 ---
 
@@ -86,35 +115,6 @@ current_learning:
 
 ---
 
-## 🔥 What I've Built
-
-### 📊 Edora Analytics Portal
-> Laravel · Moodle REST API/OAuth · Keycloak · Internship Project
-Analytics portal for Edora LMS (a Moodle-based EdTech company), built during my Full Stack Developer internship. Integrates with Moodle over REST API/OAuth, and I proposed architecture changes including Keycloak for identity management and role-based interfaces. Co-presented the portal to the team.
-
-### 💰 BudgetFlow — Personal Finance App
-> Laravel · PostgreSQL · Docker · Local AI (Mistral 7B via Ollama)
-Personal budget management app for Tunisian users (TND currency), with offline AI-generated spending insights — the model runs locally, so no financial data leaves the user's machine.
-
-### 🎮 Tunisian Hoods — FiveM Roleplay Server
-> Lua · QBCore · Discord API · Infra/DDoS mitigation
-Ongoing side project running a GTA roleplay server end-to-end: custom QBCore scripts, inventory/asset creation, Discord Rich Presence and moderation tooling, plus infrastructure and DDoS-mitigation research for the hosting side.
-
-### 📦 Intelligent Email Module
-> ERP Integration · ML-based categorization · Automated processing
-Built as part of an ERP platform — automated email routing and categorization using machine learning techniques.
-
-### 💰 CashToCash — Budget Management Web App
-> PHP · MySQL · Bootstrap · Team Project (ITEAM University)
-Collaborative personal budget management app built with a team at ITEAM University.
-[🔗 GitHub](https://github.com/mouradbenabdallah/cashtocash-projet-groupe-1-TC-6)
-
-### 🌐 Full-Stack Web Applications
-> Angular · .NET Core · REST APIs · Auth systems
-Multiple web apps built with admin dashboards and authentication systems.
-
----
-
 ## 🌐 Let's Connect
 
 <div align="center">
@@ -143,36 +143,6 @@ Multiple web apps built with admin dashboards and authentication systems.
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mouradbenabdallah&theme=dracula&hide_border=true&area=true)
-
-</div>
-
----
-
-### ✍️ Random Dev Quote
-
-<div align="center">
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-</div>
-
----
-
-### 🔝 Top Contributed Repo
-
-<div align="center">
-
-![](https://github-contributor-stats.vercel.app/api?username=mouradbenabdallah&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-</div>
-
----
-
 ## 🐍 Watch My Contributions Get Eaten
 
 <div align="center">
@@ -180,14 +150,6 @@ Multiple web apps built with admin dashboards and authentication systems.
 </div>
 
 ---
-<!-- Snake Game Repo View -->
-
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=mouradbenabdallah&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer&animation=fadeIn" />
 </div>
