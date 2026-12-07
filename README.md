@@ -130,12 +130,11 @@ A budget management app built as a team at ITEAM University. [Source code](https
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mouradbenabdallah&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=mouradbenabdallah&theme=dracula&hide_border=true" />
+<img width="49%" src="./profile-summary-card-output/dracula/0-profile-details.svg" alt="Profile details" />
+<img width="49%" src="./profile-summary-card-output/dracula/3-stats.svg" alt="GitHub stats" />
 
-<br/><br/>
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mouradbenabdallah&theme=dracula&hide_border=true&area=true)
+<img width="49%" src="./profile-summary-card-output/dracula/1-repos-per-language.svg" alt="Repos per language" />
+<img width="49%" src="./profile-summary-card-output/dracula/2-most-commit-language.svg" alt="Most committed language" />
 
 </div>
 
