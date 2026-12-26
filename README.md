@@ -15,7 +15,7 @@
 
 ### `> Full-Stack Developer & Engineering Student, Tunisia`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=900&color=6C63FF&center=true&vCenter=true&width=560&lines=Laravel+%7C+Angular+%7C+Spring+Boot+%7C+FastAPI;I+build+web+apps+that+solve+real+problems;Open+to+job+and+alternance+opportunities)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=900&color=6C63FF&center=true&vCenter=true&width=560&lines=Laravel+%7C+Angular+%7C+Spring+Boot+%7C+FastAPI;I+build+web+apps+that+solve+real+problems;Open+to+remote+job+and+alternance+opportunities)](https://git.io/typing-svg)
 
 <br/>
 
@@ -31,11 +31,11 @@
 ```yaml
 name: Mourad Ben Abdallah
 location: Tunisia
-status: Open to job and alternance opportunities
+status: Open to remote jobs and alternance
 
 education:
-  - BSc in Information Systems Development, ITEAM University (done)
-  - Engineering degree in Computer Engineering (in progress)
+  - Licence in Information Systems Development, ISET Zaghouan (done)
+  - Engineering degree, ITEAM University (2nd year)
 
 focus:
   - Full-stack web and mobile applications
@@ -50,6 +50,11 @@ learning:
 ---
 
 ## Projects
+
+### [E-Express](https://e-express.tn)
+`Laravel` `E-commerce` `VPS`
+
+My own online shop, live in production. It sells products from Tunisian sellers, with cash on delivery across all 24 governorates, guest checkout and order tracking.
 
 ### Edora Analytics Portal
 `Laravel` `Moodle REST API` `OAuth` `Keycloak`
@@ -67,9 +72,9 @@ A budget app for Tunisian users, with amounts in TND. Spending insights come fro
 A FiveM roleplay server I run myself. I write the QBCore scripts, built the Discord integration and moderation tools, and researched DDoS protection for the hosting.
 
 ### Email Module for an ERP
-`Machine learning` `ERP integration`
+`Angular` `.NET 6` `Postmark API`
 
-Automatic sorting and routing of incoming emails, built as part of an ERP platform.
+Built during my final-year internship at BisoftCom: an email module inside an ERP that classifies, stores and retrieves messages automatically.
 
 ### CashToCash
 `PHP` `MySQL` `Bootstrap`
@@ -93,6 +98,7 @@ A budget management app built as a team at ITEAM University. [Source code](https
 **Frameworks**<br/>
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=flat-square&logo=angular&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white)
@@ -102,14 +108,25 @@ A budget management app built as a team at ITEAM University. [Source code](https
 **Databases**<br/>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**DevOps and tools**<br/>
+**Cloud and DevOps**<br/>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white)
+
+---
+
+## Certifications
+
+- **Duke University (2026):** Cloud Computing Foundations; Cloud Virtualization, Containers and APIs; Cloud Data Engineering; Cloud Machine Learning Engineering and MLOps
+- **Cisco:** Python Essentials 1 and 2, Networking Basics, Introduction to Modern AI
+- **Anthropic:** Claude Code 101
 
 ---
 
